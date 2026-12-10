@@ -10,6 +10,13 @@ export const metadata = {
   title: 'All Final Year Projects (AI, Robotics, Java, Web & Mobile) | VelloreMedia Projects',
   description:
     'Browse final-year AI, Robotics & IoT, Java Spring Boot, Web & Mobile App projects starting ₹2,999 (Individual) and ₹5,999 (Group) across Tamil Nadu.',
+  alternates: {
+    canonical: '/projects',
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 async function getProjects() {

@@ -32,6 +32,20 @@ export const metadata = {
     card: 'summary_large_image',
     images: ['/velloremedia/shared/velloremedia-share-og.jpg'],
   },
+  alternates: {
+    canonical: '/',
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-snippet': -1,
+      'max-image-preview': 'large',
+      'max-video-preview': -1,
+    },
+  },
   verification: {
     google: 'bS0h5aHsaJPfaI2EzCqXazkZjue5A5zzy91zouIe-4U',
   },

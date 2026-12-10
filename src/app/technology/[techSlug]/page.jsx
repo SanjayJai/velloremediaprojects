@@ -18,6 +18,13 @@ export async function generateMetadata({ params }) {
   return {
     title: `${tech.name} Final Year Internship Projects in Tamil Nadu | VelloreMedia`,
     description: `Explore ${tech.name} (${tech.group}) final-year college internship projects starting ₹2,999 with source code, report, PPT, Offer Letter & Completion Certificate.`,
+    alternates: {
+      canonical: `/technology/${tech.slug}`,
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 

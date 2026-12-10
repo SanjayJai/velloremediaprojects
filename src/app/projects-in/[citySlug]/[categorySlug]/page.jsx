@@ -30,6 +30,13 @@ export async function generateMetadata({ params }) {
   return {
     title: `${cat.name} Internship Project in ${hub.city} | Starting ₹2,999 — VelloreMedia`,
     description: `Looking for a ${cat.name.toLowerCase()} internship project in ${hub.city}, Tamil Nadu (${hub.popularCollegesFocus})? Starting ₹2,999 with source code, report, PPT, Offer Letter & Completion Certificate.`,
+    alternates: {
+      canonical: `/projects-in/${hub.slug}/${cat.slug}`,
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 

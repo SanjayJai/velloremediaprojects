@@ -19,6 +19,13 @@ export async function generateMetadata({ params }) {
   return {
     title: `${hub.title} | Starting ₹2,999 — VelloreMedia`,
     description: hub.description,
+    alternates: {
+      canonical: `/projects-in/${hub.slug}`,
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 

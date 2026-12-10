@@ -23,6 +23,13 @@ export async function generateMetadata({ params }) {
   return {
     title: cat.seoTitle,
     description: cat.seoDescription,
+    alternates: {
+      canonical: `/category/${cat.slug}`,
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 

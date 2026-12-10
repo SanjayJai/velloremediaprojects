@@ -18,6 +18,13 @@ export async function generateMetadata({ params }) {
   return {
     title: `${dept.name} (${dept.shortCode}) Final Year Internship Projects | VelloreMedia`,
     description: `${dept.overview} Starting ₹2,999 (Individual) & ₹5,999 (Group) with Offer Letter & Completion Certificate.`,
+    alternates: {
+      canonical: `/degree/${dept.slug}`,
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 

@@ -49,6 +49,13 @@ export async function generateMetadata({ params }) {
   return {
     title: `${project.title} — Abstract, Source Code & Internship | VelloreMedia`,
     description: `${project.shortSummary} Starting ${project.individualPrice} (Individual) / ${project.groupPrice} (Group) with Offer Letter & Completion Certificate.`,
+    alternates: {
+      canonical: `/projects/${slug}`,
+    },
+    robots: {
+      index: true,
+      follow: true,
+    },
   };
 }
 

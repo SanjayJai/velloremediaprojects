@@ -56,7 +56,7 @@ export default function RootLayout({ children }) {
     <html lang="en" className={interTight.variable} suppressHydrationWarning>
       <body className="min-h-screen bg-[#f4f5f8] pt-24 text-slate-900 antialiased" suppressHydrationWarning>
         <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-WW4TGGK8"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-TCJKTW26"
           strategy="beforeInteractive"
         />
         <Script id="velloremedia-projects-gtm-init" strategy="beforeInteractive">

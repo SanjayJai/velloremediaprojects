@@ -1,6 +1,8 @@
 import Footer from '@/components/Footer';
 import Navbar from '@/components/Navbar';
+import { Analytics } from '@vercel/analytics/next';
 import { Inter_Tight } from 'next/font/google';
+import Script from 'next/script';
 import './globals.css';
 
 const interTight = Inter_Tight({
@@ -30,15 +32,26 @@ export const metadata = {
     card: 'summary_large_image',
     images: ['/velloremedia/shared/velloremedia-share-og.jpg'],
   },
+  verification: {
+    google: 'bS0h5aHsaJPfaI2EzCqXazkZjue5A5zzy91zouIe-4U',
+  },
 };
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={interTight.variable} suppressHydrationWarning>
       <body className="min-h-screen bg-[#f4f5f8] pt-24 text-slate-900 antialiased" suppressHydrationWarning>
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-WW4TGGK8"
+          strategy="beforeInteractive"
+        />
+        <Script id="velloremedia-projects-gtm-init" strategy="beforeInteractive">
+          {`window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date());`}
+        </Script>
         <Navbar />
         {children}
         <Footer />
+        <Analytics />
       </body>
     </html>
   );

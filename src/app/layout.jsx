@@ -1,0 +1,45 @@
+import Footer from '@/components/Footer';
+import Navbar from '@/components/Navbar';
+import { Inter_Tight } from 'next/font/google';
+import './globals.css';
+
+const interTight = Inter_Tight({
+  subsets: ['latin'],
+  variable: '--font-inter-tight',
+});
+
+export const metadata = {
+  metadataBase: new URL('https://projects.velloremedia.in'),
+  title: 'VelloreMedia Projects & Internships — Final Year AI, Robotics, Java, Web & App Projects in Tamil Nadu',
+  description:
+    'Tamil Nadu final-year college internship projects starting ₹2,999 (Individual) and ₹5,999 (Group). Includes Official Offer Letter on Letterhead, Source Code, Report, PPT & Completion Certificate.',
+  keywords: [
+    'Internship Project in Vellore',
+    'Internship Project in Chennai',
+    'Final Year Projects in Tamil Nadu',
+    'AI Machine Learning Internship Projects Tamil Nadu',
+    'Robotics IoT Final Year Projects',
+    'Java Spring Boot Final Year Projects',
+  ],
+  openGraph: {
+    type: 'website',
+    siteName: 'VelloreMedia Projects',
+    images: [{ url: '/velloremedia/shared/velloremedia-share-og.jpg', width: 1200, height: 630 }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: ['/velloremedia/shared/velloremedia-share-og.jpg'],
+  },
+};
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en" className={interTight.variable} suppressHydrationWarning>
+      <body className="min-h-screen bg-[#f4f5f8] pt-24 text-slate-900 antialiased" suppressHydrationWarning>
+        <Navbar />
+        {children}
+        <Footer />
+      </body>
+    </html>
+  );
+}

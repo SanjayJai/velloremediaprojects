@@ -3,7 +3,6 @@ import { DEPARTMENTS_LIST, TECHNOLOGIES_LIST } from '@/data/taxonomies';
 import { TN_COLLEGE_HUBS } from '@/data/tn-college-hubs';
 
 const BASE = 'https://projects.velloremedia.in';
-const SHARE_OG_IMAGE = `${BASE}/velloremedia/shared/velloremedia-share-og.jpg`;
 
 const CATEGORY_IMAGE_MAP = {
   'AI & Machine Learning': `${BASE}/velloremedia/services/custom-software-development-velloremedia.png`,
@@ -23,13 +22,11 @@ export default function sitemap() {
 
   for (const hub of TN_COLLEGE_HUBS) {
     for (const cat of CATEGORY_META_LIST) {
-      const catImg = CATEGORY_IMAGE_MAP[cat.name] || SHARE_OG_IMAGE;
       cityCategoryEntries.push({
         url: `${BASE}/projects-in/${hub.slug}/${cat.slug}`,
         lastModified: now,
         changeFrequency: 'daily',
         priority: hub.slug === 'vellore' || hub.slug === 'chennai' ? 0.9 : 0.85,
-        images: [catImg],
       });
     }
   }
@@ -40,56 +37,52 @@ export default function sitemap() {
       lastModified: now,
       changeFrequency: 'daily',
       priority: 1.0,
-      images: [SHARE_OG_IMAGE, `${BASE}/images/hero-agency.jpg`, ...Object.values(CATEGORY_IMAGE_MAP)],
+      images: [`${BASE}/images/hero-agency.jpg`],
     },
     {
       url: `${BASE}/projects`,
       lastModified: now,
       changeFrequency: 'daily',
       priority: 0.95,
-      images: [SHARE_OG_IMAGE, ...Object.values(CATEGORY_IMAGE_MAP)],
+      images: Object.values(CATEGORY_IMAGE_MAP),
     },
     {
       url: `${BASE}/verify`,
       lastModified: now,
       changeFrequency: 'daily',
       priority: 0.7,
-      images: [SHARE_OG_IMAGE],
     },
     ...CATEGORY_META_LIST.map((cat) => ({
       url: `${BASE}/category/${cat.slug}`,
       lastModified: now,
       changeFrequency: 'daily',
       priority: 0.9,
-      images: [CATEGORY_IMAGE_MAP[cat.name] || SHARE_OG_IMAGE, SHARE_OG_IMAGE],
+      ...(CATEGORY_IMAGE_MAP[cat.name] ? { images: [CATEGORY_IMAGE_MAP[cat.name]] } : {}),
     })),
     ...DEPARTMENTS_LIST.map((dept) => ({
       url: `${BASE}/degree/${dept.slug}`,
       lastModified: now,
       changeFrequency: 'daily',
       priority: 0.85,
-      images: [SHARE_OG_IMAGE],
     })),
     ...TECHNOLOGIES_LIST.map((tech) => ({
       url: `${BASE}/technology/${tech.slug}`,
       lastModified: now,
       changeFrequency: 'daily',
       priority: 0.85,
-      images: [SHARE_OG_IMAGE],
     })),
     ...DEFAULT_PROJECTS_CATALOG.map((p) => ({
       url: `${BASE}/projects/${p.slug}`,
       lastModified: now,
       changeFrequency: 'daily',
       priority: 0.85,
-      images: [CATEGORY_IMAGE_MAP[p.category] || SHARE_OG_IMAGE, SHARE_OG_IMAGE],
+      ...(CATEGORY_IMAGE_MAP[p.category] ? { images: [CATEGORY_IMAGE_MAP[p.category]] } : {}),
     })),
     ...TN_COLLEGE_HUBS.map((h) => ({
       url: `${BASE}/projects-in/${h.slug}`,
       lastModified: now,
       changeFrequency: 'daily',
       priority: h.slug === 'vellore' || h.slug === 'chennai' ? 0.95 : 0.9,
-      images: [SHARE_OG_IMAGE],
     })),
     ...cityCategoryEntries,
   ];

@@ -52,9 +52,48 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
+  const organizationJsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'EducationalOrganization',
+        name: 'VelloreMedia Projects & Internships',
+        url: 'https://projects.velloremedia.in',
+        logo: 'https://projects.velloremedia.in/images/velloremedia-logo.png',
+        email: 'velloremedia.official@gmail.com',
+        sameAs: ['https://velloremedia.in', 'https://www.instagram.com/velloremedia.in/'],
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Vellore',
+          addressRegion: 'Tamil Nadu',
+          addressCountry: 'IN',
+        },
+        parentOrganization: {
+          '@type': 'Organization',
+          name: 'Vellore Media Digital Solutions',
+          url: 'https://velloremedia.in',
+        },
+      },
+      {
+        '@type': 'WebSite',
+        name: 'VelloreMedia Projects & Internships',
+        url: 'https://projects.velloremedia.in',
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: 'https://projects.velloremedia.in/projects?q={search_term_string}',
+          'query-input': 'required name=search_term_string',
+        },
+      },
+    ],
+  };
+
   return (
     <html lang="en" className={interTight.variable} suppressHydrationWarning>
       <body className="min-h-screen bg-[#f4f5f8] pt-24 text-slate-900 antialiased" suppressHydrationWarning>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
         <Script
           src="https://www.googletagmanager.com/gtm.js?id=GTM-TCJKTW26"
           strategy="beforeInteractive"

@@ -66,7 +66,11 @@ export default function RootLayout({ children }) {
         url: 'https://projects.velloremedia.in',
         logo: 'https://projects.velloremedia.in/images/velloremedia-logo.png',
         email: 'velloremedia.official@gmail.com',
-        sameAs: ['https://velloremedia.in', 'https://www.instagram.com/velloremedia.in/'],
+        sameAs: [
+          'https://velloremedia.in',
+          'https://tools.velloremedia.in',
+          'https://www.instagram.com/velloremedia.in/',
+        ],
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Vellore',

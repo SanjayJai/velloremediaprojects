@@ -105,6 +105,13 @@ const Footer = () => {
             <Link href="/trending-projects" className="hover:text-blue-800">Trending 2026</Link>
             <Link href="/verify" className="hover:text-blue-800">Verify Certificate</Link>
             <a
+              href="https://tools.velloremedia.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-blue-800">
+              Free CGPA &amp; Abstract Tools ↗
+            </a>
+            <a
               href="https://velloremedia.in/services"
               target="_blank"
               rel="noopener noreferrer"

@@ -7,7 +7,6 @@ export const PROJECT_CATEGORIES = [
   'Data Science & Analytics',
   'Cybersecurity & Blockchain',
   'Cloud Computing & DevOps',
-  'PHP & Laravel',
 ];
 
 export const CATEGORY_META_LIST = [
@@ -154,23 +153,6 @@ export const CATEGORY_META_LIST = [
         question: 'Do Cloud projects require paid AWS/GCP credit cards?',
         answer:
           'No. We use Docker local stacks and free-tier cloud workflows so students incur zero mandatory cloud charges.',
-      },
-    ],
-  },
-  {
-    slug: 'php-laravel',
-    name: 'PHP & Laravel',
-    seoTitle: 'PHP & Laravel Final Year Internship Projects in Tamil Nadu | VelloreMedia',
-    seoDescription:
-      'Laravel 11, PHP 8, MySQL & Blade/REST final-year college internship projects for BCA, BSc CS, MCA & BE students starting ₹2,999 with Offer Letter & Certificate.',
-    overview:
-      'Clean MVC Laravel and PHP/MySQL business management, campus ERP, and e-commerce final-year projects ideal for BCA, BSc Computer Science, and MCA.',
-    skillsCovered: ['PHP 8', 'Laravel 11 MVC', 'MySQL', 'Tailwind / Bootstrap', 'REST APIs'],
-    faqs: [
-      {
-        question: 'Are PHP & Laravel projects easy to run with XAMPP on Windows?',
-        answer:
-          'Yes. Every PHP/Laravel project runs cleanly on XAMPP/Laragon with an included SQL dump and step-by-step setup guide.',
       },
     ],
   },
@@ -631,52 +613,6 @@ export const DEFAULT_PROJECTS_CATALOG = [
     deliverables: [
       'Terraform IaC scripts + GitHub Actions YAML + Monitoring UI',
       'Cloud architecture diagram, abstract, report & PPT',
-      'Official Internship Offer Letter & Completion Certificate',
-    ],
-    featured: false,
-  },
-  {
-    slug: 'php-laravel-college-hostel-mess-erp',
-    title: 'Laravel Smart Hostel Room Allocation & Mess Billing System',
-    category: 'PHP & Laravel',
-    badge: 'Laravel 11 MVC',
-    degreeSuitability: 'BCA / BSc CS / MCA / BE IT',
-    individualPrice: '₹2,999',
-    groupPrice: '₹5,999',
-    techStack: ['PHP 8', 'Laravel 11', 'MySQL', 'Tailwind CSS'],
-    shortSummary: 'Room allotment, gate-pass approval, and monthly mess fee calculation built in Laravel.',
-    abstract:
-      'Automates college hostel bed allocation, student leave/gate-pass workflows, and monthly mess bill generation.',
-    problemStatement:
-      'Hostel wardens track room vacancies and mess attendance in manual registers.',
-    proposedSystem:
-      'Role-based Laravel web portal handles student applications, warden approvals, and automated monthly fee receipts.',
-    deliverables: [
-      'Complete Laravel 11 + MySQL source & SQL dump',
-      'ER diagram, abstract, full report & PPT',
-      'Official Internship Offer Letter & Completion Certificate',
-    ],
-    featured: true,
-  },
-  {
-    slug: 'php-laravel-clinic-appointment-inventory-portal',
-    title: 'PHP Laravel Clinic Appointment & Medicine Stock Portal',
-    category: 'PHP & Laravel',
-    badge: 'XAMPP Ready PHP',
-    degreeSuitability: 'BCA / BSc CS / Diploma / MCA',
-    individualPrice: '₹2,999',
-    groupPrice: '₹5,999',
-    techStack: ['PHP 8', 'Laravel', 'MySQL', 'Bootstrap'],
-    shortSummary: 'Online patient token booking, prescription history, and low-stock pharmacy alerts.',
-    abstract:
-      'Clean MVC clinic management application enabling receptionists, doctors, and pharmacists to coordinate patient visits.',
-    problemStatement:
-      'Local clinics struggle with manual appointment tokens and unmonitored medicine expiry.',
-    proposedSystem:
-      'Laravel portal schedules patient slots, records visit notes, and alerts staff when medicine stock drops below threshold.',
-    deliverables: [
-      'PHP/Laravel source code + MySQL database',
-      'Abstract, DFD, project report & PPT',
       'Official Internship Offer Letter & Completion Certificate',
     ],
     featured: false,

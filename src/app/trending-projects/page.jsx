@@ -102,9 +102,9 @@ export default function TrendingProjectsPage() {
         <ProjectCatalogClient initialProjects={trendingProjects} />
       </section>
 
-      {/* Explore All 9 Domains */}
+      {/* Explore All 8 Domains */}
       <section className="rounded-3xl border border-slate-200 bg-white p-7">
-        <h2 className="text-lg font-bold text-slate-900">Browse All 9 Project Domains</h2>
+        <h2 className="text-lg font-bold text-slate-900">Browse All 8 Project Domains</h2>
         <div className="mt-4 flex flex-wrap gap-2">
           {CATEGORY_META_LIST.map((cat) => (
             <Link

@@ -51,7 +51,6 @@ const CATEGORY_IMAGE_MAP = {
   'data-science-analytics': '/velloremedia/home/velloremedia-local-seo-growth-analytics-tamil-nadu.webp',
   'cybersecurity-blockchain': '/velloremedia/services/seo-local-seo-velloremedia.webp',
   'cloud-computing-devops': '/velloremedia/services/digital-marketing-velloremedia.webp',
-  'php-laravel': '/velloremedia/services/website-development-velloremedia-tamil-nadu.jpg',
 };
 
 const WORK_SHOWCASE_PREVIEWS = [
@@ -169,7 +168,7 @@ export default function HomePage() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {CATEGORY_META_LIST.map((cat) => (
             <Link
               key={cat.slug}

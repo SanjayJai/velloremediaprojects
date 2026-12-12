@@ -100,7 +100,6 @@ export const DEPARTMENTS_LIST = [
 export const TECHNOLOGIES_LIST = [
   { slug: 'python', name: 'Python', group: 'AI & Backend', matchToken: 'Python' },
   { slug: 'java', name: 'Java', group: 'Enterprise Backend', matchToken: 'Java' },
-  { slug: 'php-laravel', name: 'PHP and Laravel', group: 'Web Backend', matchToken: 'Laravel' },
   { slug: 'reactjs', name: 'React.js', group: 'Frontend', matchToken: 'React' },
   { slug: 'nextjs', name: 'Next.js', group: 'Full-Stack Web', matchToken: 'Next.js' },
   { slug: 'mern-stack', name: 'MERN Stack', group: 'Full-Stack Web', matchToken: 'MongoDB' },

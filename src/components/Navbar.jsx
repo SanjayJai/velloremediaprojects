@@ -82,7 +82,7 @@ const Navbar = () => {
             )}
           </div>
 
-          {/* 9 Technical Domains Dropdown */}
+          {/* 8 Technical Domains Dropdown */}
           <div
             className="relative"
             onMouseEnter={() => setOpenMenu('domains')}

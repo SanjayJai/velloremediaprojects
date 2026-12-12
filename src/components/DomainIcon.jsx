@@ -3,7 +3,6 @@ import {
   Bot,
   BrainCircuit,
   Cloud,
-  Code2,
   Coffee,
   Globe,
   ShieldAlert,
@@ -19,7 +18,6 @@ const STYLE_MAP = {
   'Data Science & Analytics': 'bg-blue-50 text-blue-900',
   'Cybersecurity & Blockchain': 'bg-slate-200 text-slate-900',
   'Cloud Computing & DevOps': 'bg-sky-50 text-blue-800',
-  'PHP & Laravel': 'bg-indigo-50 text-indigo-900',
 };
 
 const DomainIcon = ({ category, className = 'size-5' }) => {
@@ -35,7 +33,6 @@ const DomainIcon = ({ category, className = 'size-5' }) => {
       {category === 'Data Science & Analytics' && <BarChart3 className={className} />}
       {category === 'Cybersecurity & Blockchain' && <ShieldAlert className={className} />}
       {category === 'Cloud Computing & DevOps' && <Cloud className={className} />}
-      {category === 'PHP & Laravel' && <Code2 className={className} />}
     </span>
   );
 };

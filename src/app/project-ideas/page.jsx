@@ -9,7 +9,7 @@ import Link from 'next/link';
 export const metadata = {
   title: 'Final Year Project Ideas & Internship Project Ideas in Vellore, Tamil Nadu | VelloreMedia',
   description:
-    'Explore trending Final Year Project Ideas and Internship Project Ideas in Vellore & Tamil Nadu across Robotics & IoT, AI & Machine Learning, Java, Web, Mobile Apps, Data Science, Cybersecurity, Cloud & PHP Laravel.',
+    'Explore trending Final Year Project Ideas and Internship Project Ideas in Vellore & Tamil Nadu across Robotics & IoT, AI & Machine Learning, Java, Web, Mobile Apps, Data Science, Cybersecurity & Cloud DevOps.',
   keywords: [
     'Final Year Project Ideas',
     'Internship Project Ideas',
@@ -51,9 +51,9 @@ export default function ProjectIdeasPage() {
           <strong>final year project ideas</strong> and <strong>internship project ideas</strong> across{' '}
           <strong>Robotics &amp; IoT</strong>, <strong>AI &amp; Machine Learning</strong>,{' '}
           <strong>Java Spring Boot</strong>, <strong>Web Development</strong>, <strong>Mobile Apps</strong>,{' '}
-          <strong>Data Science</strong>, <strong>Cybersecurity</strong>, <strong>Cloud DevOps</strong>, and{' '}
-          <strong>PHP &amp; Laravel</strong> — starting at <strong>₹2,999</strong> (Individual) and{' '}
-          <strong>₹5,999</strong> (Group) with Official Offer Letter &amp; Completion Certificate.
+          <strong>Data Science</strong>, <strong>Cybersecurity</strong>, and <strong>Cloud DevOps</strong> — starting at{' '}
+          <strong>₹2,999</strong> (Individual) and <strong>₹5,999</strong> (Group) with Official Offer Letter &amp;
+          Completion Certificate.
         </p>
 
         <div className="mt-6 flex flex-wrap gap-3">

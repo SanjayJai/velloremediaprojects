@@ -83,7 +83,7 @@ export default function InternshipsPage() {
         <p className="mt-3 max-w-3xl text-base leading-relaxed text-slate-600">
           Designed exclusively for <strong>BE, BTech, MCA, BCA, and BSc students across Tamil Nadu</strong> who need a
           real working project plus official internship documentation for university credit. Choose 15-day, 30-day,
-          45-day, or 60-day internship schedules across 9 technical domains.
+          45-day, or 60-day internship schedules across 8 technical domains.
         </p>
 
         <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
@@ -154,13 +154,13 @@ export default function InternshipsPage() {
               <CheckCircle2 className="size-4 text-emerald-400" /> Review 1, Review 2 &amp; Final Viva team coaching
             </li>
             <li className="flex items-center gap-2">
-              <CheckCircle2 className="size-4 text-emerald-400" /> Customizable modules for all 9 domains
+              <CheckCircle2 className="size-4 text-emerald-400" /> Customizable modules for all 8 domains
             </li>
           </ul>
         </div>
       </section>
 
-      {/* 9 Domains */}
+      {/* 8 Domains */}
       <section className="space-y-4">
         <h2 className="text-2xl font-bold text-slate-900">Choose Your Internship Project Domain</h2>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

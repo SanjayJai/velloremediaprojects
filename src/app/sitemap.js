@@ -13,7 +13,6 @@ const CATEGORY_IMAGE_MAP = {
   'Data Science & Analytics': `${BASE}/velloremedia/home/velloremedia-local-seo-growth-analytics-tamil-nadu.webp`,
   'Cybersecurity & Blockchain': `${BASE}/velloremedia/services/discovery-local-strategy-tamil-nadu.jpg`,
   'Cloud Computing & DevOps': `${BASE}/velloremedia/services/business-growth-consulting-velloremedia.webp`,
-  'PHP & Laravel': `${BASE}/velloremedia/services/ecommerce-website-presentation-velloremedia.gif`,
 };
 
 export default function sitemap() {

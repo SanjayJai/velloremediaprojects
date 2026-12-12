@@ -42,7 +42,7 @@ const HUB_FAQS = [
   {
     question: 'Can we book a Robotics & IoT or AI project from outside Vellore?',
     answer:
-      'Yes. Software projects (AI/ML, Java, Web, Mobile, Data Science, Cloud, Cybersecurity, PHP) include live 1-on-1 remote setup and code walkthroughs, and Robotics & IoT hardware kits can be shipped across Tamil Nadu with full circuit & code explanation.',
+      'Yes. Software projects (AI/ML, Java, Web, Mobile, Data Science, Cloud, Cybersecurity) include live 1-on-1 remote setup and code walkthroughs, and Robotics & IoT hardware kits can be shipped across Tamil Nadu with full circuit & code explanation.',
   },
 ];
 
@@ -78,7 +78,7 @@ export default function TamilNaduHubPage() {
       {/* Hero */}
       <section className="rounded-3xl border border-slate-200 bg-white p-8 shadow-xs sm:p-10">
         <span className="inline-flex items-center gap-2 rounded-full bg-blue-50 px-3.5 py-1 text-xs font-semibold text-blue-800">
-          <MapPin className="size-3.5" /> Statewide Tamil Nadu Hub · 21 College Cities · 9 Technical Domains
+          <MapPin className="size-3.5" /> Statewide Tamil Nadu Hub · 21 College Cities · 8 Technical Domains
         </span>
         <h1 className="mt-4 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">
           Final Year College &amp; Internship Projects Across Tamil Nadu
@@ -116,8 +116,8 @@ export default function TamilNaduHubPage() {
             All 21 Tamil Nadu Cities — College &amp; Domain Directory
           </h2>
           <p className="mt-1 text-sm text-slate-600">
-            Every city hub connects directly to all 9 engineering &amp; CS project domains including Robotics &amp; IoT,
-            AI &amp; ML, Java, Web, Mobile Apps, Data Science, Cybersecurity, Cloud &amp; PHP Laravel.
+            Every city hub connects directly to all 8 engineering &amp; CS project domains including Robotics &amp; IoT,
+            AI &amp; ML, Java, Web, Mobile Apps, Data Science, Cybersecurity &amp; Cloud DevOps.
           </p>
         </div>
 
@@ -160,7 +160,7 @@ export default function TamilNaduHubPage() {
                 <Link
                   href={`/projects-in/${hub.slug}`}
                   className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-800 hover:underline">
-                  View All 9 Domains in {hub.city} <ArrowRight className="size-3.5" />
+                  View All 8 Domains in {hub.city} <ArrowRight className="size-3.5" />
                 </Link>
               </div>
             </div>

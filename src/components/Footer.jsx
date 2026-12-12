@@ -75,7 +75,6 @@ const Footer = () => {
               <li><Link href="/category/data-science-analytics" className="hover:text-blue-800">Data Science</Link></li>
               <li><Link href="/category/cybersecurity-blockchain" className="hover:text-blue-800">Cybersecurity</Link></li>
               <li><Link href="/category/cloud-computing-devops" className="hover:text-blue-800">Cloud &amp; DevOps</Link></li>
-              <li><Link href="/category/php-laravel" className="hover:text-blue-800">PHP &amp; Laravel</Link></li>
             </ul>
           </div>
 

@@ -3,6 +3,7 @@ import ProjectCatalogClient from '@/components/ProjectCatalogClient';
 import StudentEnquiryForm from '@/components/StudentEnquiryForm';
 import { CATEGORY_META_LIST, DEFAULT_PROJECTS_CATALOG } from '@/data/projects-catalog';
 import { TN_COLLEGE_HUBS } from '@/data/tn-college-hubs';
+import { buildBreadcrumbSchema, buildFaqSchema, buildServiceSchema } from '@/lib/seo-schema';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
@@ -36,11 +37,29 @@ export default async function CityProjectsPage({ params }) {
     notFound();
   }
 
+  const breadcrumbJsonLd = buildBreadcrumbSchema([
+    { name: 'Home', url: '/' },
+    { name: 'Tamil Nadu Hub', url: '/projects-in' },
+    { name: hub.city, url: `/projects-in/${hub.slug}` },
+  ]);
+  const serviceJsonLd = buildServiceSchema({
+    name: `College Final-Year & Internship Projects in ${hub.city}`,
+    description: hub.description,
+    url: `/projects-in/${hub.slug}`,
+    areaServed: `${hub.city}, Tamil Nadu`,
+  });
+  const faqJsonLd = buildFaqSchema(hub.faqs);
+
   return (
     <main className="mx-auto max-w-7xl space-y-12 px-4 py-12 sm:px-6 lg:px-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
+      {faqJsonLd && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+      )}
       <div className="text-xs text-slate-500">
         <Link href="/" className="hover:text-blue-700">Home</Link> /{' '}
-        <Link href="/projects" className="hover:text-blue-700">Projects</Link> /{' '}
+        <Link href="/projects-in" className="hover:text-blue-700">Tamil Nadu Hub</Link> /{' '}
         <span className="text-slate-800">{hub.city}</span>
       </div>
 

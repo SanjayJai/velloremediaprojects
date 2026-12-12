@@ -78,8 +78,11 @@ const Navbar = () => {
             )}
           </div>
 
-          <Link href="/projects-in/vellore" className="transition-colors hover:text-blue-800">
+          <Link href="/projects-in" className="transition-colors hover:text-blue-800">
             Tamil Nadu Cities
+          </Link>
+          <Link href="/internships" className="transition-colors hover:text-blue-800">
+            Internships
           </Link>
           <Link href="/verify" className="transition-colors hover:text-blue-800">
             Verify Certificate

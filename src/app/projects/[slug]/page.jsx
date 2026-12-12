@@ -3,6 +3,7 @@ import StudentEnquiryForm from '@/components/StudentEnquiryForm';
 import { DEFAULT_PROJECTS_CATALOG, getCategorySlug } from '@/data/projects-catalog';
 import { TN_COLLEGE_HUBS } from '@/data/tn-college-hubs';
 import { connectMongoose, isMongoConfigured } from '@/lib/mongoose';
+import { buildBreadcrumbSchema, buildProjectSchema } from '@/lib/seo-schema';
 import { Project } from '@/models/Project';
 import { CheckCircle2, GraduationCap, MapPin } from 'lucide-react';
 import Link from 'next/link';
@@ -66,8 +67,18 @@ export default async function ProjectDetailPage({ params }) {
     notFound();
   }
 
+  const breadcrumbJsonLd = buildBreadcrumbSchema([
+    { name: 'Home', url: '/' },
+    { name: 'Projects', url: '/projects' },
+    { name: project.category, url: `/category/${getCategorySlug(project.category)}` },
+    { name: project.title, url: `/projects/${project.slug}` },
+  ]);
+  const projectJsonLd = buildProjectSchema(project);
+
   return (
     <main className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(projectJsonLd) }} />
       <div className="mb-6 text-xs text-slate-500">
         <Link href="/" className="hover:text-blue-700">Home</Link> /{' '}
         <Link href="/projects" className="hover:text-blue-700">Projects</Link> /{' '}
@@ -150,12 +161,17 @@ export default async function ProjectDetailPage({ params }) {
           </div>
 
           <div className="space-y-4 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
-            <h3 className="flex items-center gap-1.5 text-base font-bold text-slate-900">
-              <MapPin className="size-4 text-blue-700" />
-              <span>Book This {project.category} Project Across Tamil Nadu</span>
-            </h3>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h3 className="flex items-center gap-1.5 text-base font-bold text-slate-900">
+                <MapPin className="size-4 text-blue-700" />
+                <span>Book This {project.category} Project Across Tamil Nadu (21 Cities)</span>
+              </h3>
+              <Link href="/projects-in" className="text-xs font-semibold text-blue-800 hover:underline">
+                View Tamil Nadu Hub →
+              </Link>
+            </div>
             <div className="flex flex-wrap gap-2">
-              {TN_COLLEGE_HUBS.slice(0, 10).map((hub) => (
+              {TN_COLLEGE_HUBS.map((hub) => (
                 <Link
                   key={hub.slug}
                   href={`/projects-in/${hub.slug}/${getCategorySlug(project.category)}`}

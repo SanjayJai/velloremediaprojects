@@ -7,6 +7,7 @@ import {
   getCategoryBySlug,
 } from '@/data/projects-catalog';
 import { TN_COLLEGE_HUBS } from '@/data/tn-college-hubs';
+import { buildBreadcrumbSchema, buildFaqSchema, buildServiceSchema } from '@/lib/seo-schema';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
@@ -41,9 +42,25 @@ export default async function CategoryDetailPage({ params }) {
   }
 
   const projects = DEFAULT_PROJECTS_CATALOG.filter((p) => p.category === cat.name);
+  const breadcrumbJsonLd = buildBreadcrumbSchema([
+    { name: 'Home', url: '/' },
+    { name: 'Projects', url: '/projects' },
+    { name: cat.name, url: `/category/${cat.slug}` },
+  ]);
+  const serviceJsonLd = buildServiceSchema({
+    name: `${cat.name} Final Year & Internship Projects`,
+    description: cat.seoDescription,
+    url: `/category/${cat.slug}`,
+  });
+  const faqJsonLd = buildFaqSchema(cat.faqs);
 
   return (
     <main className="mx-auto max-w-7xl space-y-14 px-4 py-12 sm:px-6 lg:px-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
+      {faqJsonLd && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
+      )}
       <div className="text-xs text-slate-500">
         <Link href="/" className="hover:text-blue-700">Home</Link> /{' '}
         <Link href="/projects" className="hover:text-blue-700">Projects</Link> /{' '}

@@ -197,15 +197,34 @@ export default function HomePage() {
 
       {/* Featured Project Catalog */}
       <Reveal className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
-        <div className="mb-6 space-y-1.5">
-          <span className="vm-badge-green">E-Commerce Project Store</span>
-          <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
-            Trending Final-Year Projects &amp; Abstracts
-          </h2>
-          <p className="text-sm text-slate-600">
-            Every project includes working source code, IEEE/base paper reference, project report, PPT, Official Offer
-            Letter &amp; Completion Certificate.
-          </p>
+        <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+          <div className="space-y-1.5">
+            <span className="vm-badge-green">E-Commerce Project Store</span>
+            <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
+              Trending Final-Year Projects &amp; Abstracts
+            </h2>
+            <p className="text-sm text-slate-600">
+              Every project includes working source code, IEEE/base paper reference, project report, PPT, Official Offer
+              Letter &amp; Completion Certificate.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            <Link
+              href="/trending-projects"
+              className="rounded-full bg-blue-800 px-4 py-2 text-xs font-semibold text-white transition hover:bg-blue-950">
+              All Trending 2026 →
+            </Link>
+            <Link
+              href="/ieee-projects"
+              className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-800 transition hover:border-blue-400 hover:text-blue-800">
+              IEEE Projects
+            </Link>
+            <Link
+              href="/project-ideas"
+              className="rounded-full border border-slate-200 bg-white px-4 py-2 text-xs font-semibold text-slate-800 transition hover:border-blue-400 hover:text-blue-800">
+              Project Ideas
+            </Link>
+          </div>
         </div>
         <ProjectCatalogClient initialProjects={featured} />
       </Reveal>

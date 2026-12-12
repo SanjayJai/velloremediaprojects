@@ -16,8 +16,8 @@ const Footer = () => {
       </figure>
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
-          <div className="space-y-4 md:col-span-4">
+        <div className="grid grid-cols-1 gap-10 md:grid-cols-12 lg:gap-8">
+          <div className="space-y-4 md:col-span-6 lg:col-span-4">
             <Image
               src="/images/velloremedia-logo.png"
               alt="VelloreMedia Projects & Internships"
@@ -26,9 +26,9 @@ const Footer = () => {
               className="h-11 w-auto object-contain"
             />
             <p className="text-sm font-semibold text-slate-900">Design. Develop. Grow Online.</p>
-            <p className="text-sm text-slate-600">
-              Tamil Nadu college final-year internship projects—with Official Offer Letter on Letterhead, Complete
-              Source Code, Report/PPT &amp; Completion Certificate.
+            <p className="text-sm leading-relaxed text-slate-600">
+              Tamil Nadu college final-year &amp; IEEE internship projects—with Official Offer Letter on Letterhead,
+              Complete Source Code, Report/PPT &amp; Verifiable Completion Certificate.
             </p>
             <div className="rounded-2xl border border-slate-200 bg-slate-50 p-3.5 text-xs text-slate-700">
               <p className="font-semibold text-slate-900">VelloreMedia Projects · Tamil Nadu</p>
@@ -51,9 +51,22 @@ const Footer = () => {
             </div>
           </div>
 
-          <div className="space-y-3 md:col-span-2">
+          <div className="space-y-3 md:col-span-3 lg:col-span-2">
+            <p className="text-xs font-semibold tracking-wider text-slate-500 uppercase">Programs</p>
+            <ul className="space-y-2 text-sm text-slate-700">
+              <li><Link href="/projects" className="hover:text-blue-800">All Projects</Link></li>
+              <li><Link href="/trending-projects" className="hover:text-blue-800">Trending 2026</Link></li>
+              <li><Link href="/ieee-projects" className="hover:text-blue-800">IEEE Projects</Link></li>
+              <li><Link href="/project-ideas" className="hover:text-blue-800">Project Ideas</Link></li>
+              <li><Link href="/internships" className="hover:text-blue-800">Internships</Link></li>
+              <li><Link href="/projects-in" className="hover:text-blue-800">Tamil Nadu Hub</Link></li>
+              <li><Link href="/verify" className="hover:text-blue-800">Verify Certificate</Link></li>
+            </ul>
+          </div>
+
+          <div className="space-y-3 md:col-span-3 lg:col-span-2">
             <p className="text-xs font-semibold tracking-wider text-slate-500 uppercase">Domains</p>
-            <ul className="space-y-1.5 text-sm text-slate-700">
+            <ul className="space-y-2 text-sm text-slate-700">
               <li><Link href="/category/ai-machine-learning" className="hover:text-blue-800">AI &amp; ML</Link></li>
               <li><Link href="/category/robotics-iot" className="hover:text-blue-800">Robotics &amp; IoT</Link></li>
               <li><Link href="/category/java-spring-boot" className="hover:text-blue-800">Java &amp; Spring Boot</Link></li>
@@ -66,30 +79,34 @@ const Footer = () => {
             </ul>
           </div>
 
-          <div className="space-y-3 md:col-span-6">
-            <p className="text-xs font-semibold tracking-wider text-slate-500 uppercase">
-              Tamil Nadu College Cities ({TN_COLLEGE_HUBS.length})
-            </p>
-            <div className="grid grid-cols-2 gap-1.5 text-xs text-slate-700 sm:grid-cols-3">
+          <div className="space-y-3 md:col-span-12 lg:col-span-4">
+            <div className="flex items-center justify-between">
+              <p className="text-xs font-semibold tracking-wider text-slate-500 uppercase">
+                Tamil Nadu Cities ({TN_COLLEGE_HUBS.length})
+              </p>
+              <Link href="/projects-in" className="text-xs font-semibold text-blue-800 hover:underline">
+                View All →
+              </Link>
+            </div>
+            <div className="grid grid-cols-2 gap-x-4 gap-y-2 text-xs text-slate-700 sm:grid-cols-3">
               {TN_COLLEGE_HUBS.map((hub) => (
-                <Link key={hub.slug} href={`/projects-in/${hub.slug}`} className="hover:text-blue-800">
-                  {hub.city} Projects →
+                <Link key={hub.slug} href={`/projects-in/${hub.slug}`} className="truncate hover:text-blue-800">
+                  {hub.city} Projects
                 </Link>
               ))}
             </div>
           </div>
         </div>
 
-        <div className="mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-slate-200 pt-6 text-xs text-slate-500">
+        <div className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6 text-xs text-slate-500">
           <p>© {new Date().getFullYear()} Vellore Media Digital Solutions. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-4">
             <Link href="/projects-in" className="hover:text-blue-800">Tamil Nadu Hub</Link>
             <Link href="/ieee-projects" className="hover:text-blue-800">IEEE Projects</Link>
-            <Link href="/project-ideas" className="hover:text-blue-800">Project Ideas</Link>
-            <Link href="/internships" className="hover:text-blue-800">Internships</Link>
+            <Link href="/trending-projects" className="hover:text-blue-800">Trending 2026</Link>
             <Link href="/verify" className="hover:text-blue-800">Verify Certificate</Link>
             <a href="https://velloremedia.in" target="_blank" rel="noopener noreferrer" className="hover:text-blue-800">
-              velloremedia.in
+              velloremedia.in ↗
             </a>
           </div>
         </div>

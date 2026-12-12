@@ -47,6 +47,12 @@ export default function sitemap() {
       images: Object.values(CATEGORY_IMAGE_MAP),
     },
     {
+      url: `${BASE}/trending-projects`,
+      lastModified: now,
+      changeFrequency: 'daily',
+      priority: 0.95,
+    },
+    {
       url: `${BASE}/project-ideas`,
       lastModified: now,
       changeFrequency: 'daily',

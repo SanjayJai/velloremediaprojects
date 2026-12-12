@@ -2,10 +2,10 @@ function createCityHub(slug, city, popularCollegesFocus, customDescription) {
   return {
     slug,
     city,
-    title: `Internship Project in ${city} — Final Year BE, BTech, MCA & BCA`,
+    title: `College & Internship Projects in ${city} — Final Year Project Ideas`,
     description:
       customDescription ||
-      `Best internship project in ${city} for BE, BTech, MCA, BCA & BSc students across ${popularCollegesFocus}—starting ₹2,999 with Official Offer Letter & Completion Certificate.`,
+      `Best college projects and final year internship project ideas in ${city} for BE, BTech, MCA, BCA & BSc students (${popularCollegesFocus}) across AI, Robotics & IoT, Java, Web & Mobile Apps—starting ₹2,999 with Official Offer Letter & Completion Certificate.`,
     popularCollegesFocus,
     highlights: [
       'AI, Robotics, Java, Python, Web & Mobile Apps',

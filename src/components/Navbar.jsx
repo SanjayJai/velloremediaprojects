@@ -45,6 +45,9 @@ const Navbar = () => {
           <Link href="/projects" className="transition-colors hover:text-blue-800">
             All Projects
           </Link>
+          <Link href="/project-ideas" className="transition-colors hover:text-blue-800">
+            Project Ideas
+          </Link>
 
           {/* Interactive Domains Dropdown */}
           <div

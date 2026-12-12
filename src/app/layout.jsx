@@ -12,15 +12,18 @@ const interTight = Inter_Tight({
 
 export const metadata = {
   metadataBase: new URL('https://projects.velloremedia.in'),
-  title: 'VelloreMedia Projects & Internships — Final Year AI, Robotics, Java, Web & App Projects in Tamil Nadu',
+  title:
+    'College Projects in Vellore & Tamil Nadu — Final Year & Internship Project Ideas (AI, Robotics, Java, Web)',
   description:
-    'Tamil Nadu final-year college internship projects starting ₹2,999 (Individual) and ₹5,999 (Group). Includes Official Offer Letter on Letterhead, Source Code, Report, PPT & Completion Certificate.',
+    'College projects in Vellore & Tamil Nadu with trending final year project ideas and internship project ideas across Robotics & IoT, AI & ML, Java, Web & Mobile Apps starting ₹2,999. Includes Offer Letter & Completion Certificate.',
   keywords: [
+    'College Projects in Vellore',
     'Internship Project in Vellore',
-    'Internship Project in Chennai',
-    'Final Year Projects in Tamil Nadu',
-    'AI Machine Learning Internship Projects Tamil Nadu',
+    'Final Year Project Ideas',
+    'Internship Project Ideas',
+    'College Projects in Tamil Nadu',
     'Robotics IoT Final Year Projects',
+    'AI Machine Learning Internship Projects Tamil Nadu',
     'Java Spring Boot Final Year Projects',
   ],
   openGraph: {

@@ -658,4 +658,100 @@ export const DEFAULT_PROJECTS_CATALOG = [
     ],
     featured: false,
   },
+  {
+    slug: 'ieee-ece-smart-grid-fault-detection-iot',
+    title: 'IEEE ECE/EEE: IoT Smart Grid Load Forecasting & Transmission Fault Detector',
+    category: 'Robotics & IoT',
+    badge: 'IEEE 2026 · ECE/EEE',
+    degreeSuitability: 'BE ECE / BE EEE / BTech / ME',
+    individualPrice: '₹2,999',
+    groupPrice: '₹5,999',
+    techStack: ['ESP32', 'ACS712 / ZMPT101B', 'MQTT', 'Python ML', 'Embedded C'],
+    shortSummary:
+      'IEEE-aligned smart grid line-to-ground fault locator with real-time current/voltage telemetry and load prediction.',
+    abstract:
+      'Implements an IEEE-referenced smart distribution line monitoring node using current/voltage sensors and ESP32 to detect short-circuit or open-line faults within milliseconds and transmit GPS/node alerts to a substation dashboard.',
+    problemStatement:
+      'Overhead distribution faults take hours to patrol manually, prolonging industrial and residential power outages.',
+    proposedSystem:
+      'ESP32 edge nodes sample phase voltage and current, classify fault signatures, and alert engineers on a live cloud telemetry dashboard.',
+    deliverables: [
+      'IEEE base paper + working Embedded C / Python firmware',
+      'Circuit schematic, Simulation/Hardware demo & IEEE report',
+      'Official Internship Offer Letter & Completion Certificate',
+    ],
+    featured: true,
+  },
+  {
+    slug: 'ieee-ece-fpga-verilog-image-denoising',
+    title: 'IEEE ECE: FPGA Verilog Real-Time Sobel Edge Detection & Median Noise Filter',
+    category: 'Robotics & IoT',
+    badge: 'IEEE VLSI · ECE',
+    degreeSuitability: 'BE ECE / ME VLSI / Embedded Systems',
+    individualPrice: '₹2,999',
+    groupPrice: '₹5,999',
+    techStack: ['Verilog HDL', 'Xilinx Vivado', 'FPGA', 'MATLAB', 'Python OpenCV'],
+    shortSummary:
+      'Low-latency hardware image denoising and Sobel edge extraction architecture synthesized in Verilog HDL.',
+    abstract:
+      'Designs a pipelined 3×3 median filter and Sobel edge detector in Verilog HDL for satellite and medical imaging streams, benchmarking LUT utilization, timing slack, and PSNR against software baselines.',
+    problemStatement:
+      'CPU-based image filtering struggles to meet deterministic microsecond latency in embedded vision sensors.',
+    proposedSystem:
+      'Parallelized sliding-window Verilog architecture processes pixel streams in real time with verified Xilinx Vivado testbenches.',
+    deliverables: [
+      'Complete Verilog HDL code + Vivado testbench & waveforms',
+      'IEEE base paper analysis, PSNR benchmark, report & PPT',
+      'Official Internship Offer Letter & Completion Certificate',
+    ],
+    featured: false,
+  },
+  {
+    slug: 'ieee-ai-ecg-arrhythmia-detection-resnet',
+    title: 'IEEE CSE/ECE: Deep Learning ECG Arrhythmia & Cardiac Anomaly Classifier',
+    category: 'AI & Machine Learning',
+    badge: 'IEEE 2026 · CSE/ECE',
+    degreeSuitability: 'BE CSE / BE ECE / AI&DS / MCA',
+    individualPrice: '₹2,999',
+    groupPrice: '₹5,999',
+    techStack: ['Python', 'PyTorch', '1D-ResNet', 'MIT-BIH Dataset', 'FastAPI'],
+    shortSummary:
+      'IEEE biomedical signal processing project classifying 5 cardiac arrhythmia classes from raw ECG waveforms.',
+    abstract:
+      'Uses wavelet denoising and a lightweight 1D Convolutional Residual Network trained on MIT-BIH ECG recordings to classify normal beats, atrial premature contractions, and ventricular arrhythmias with explainable attention maps.',
+    problemStatement:
+      'Long Holter ECG recordings require tedious manual screening by cardiologists to spot rare arrhythmia episodes.',
+    proposedSystem:
+      'Automated deep-learning pipeline segments R-peaks, classifies beats accurately, and outputs clinical confidence scores in a web viewer.',
+    deliverables: [
+      'IEEE base paper + PyTorch training notebook & FastAPI UI',
+      'Confusion matrix, ROC curves, full report & PPT',
+      'Official Internship Offer Letter & Completion Certificate',
+    ],
+    featured: true,
+  },
+  {
+    slug: 'ieee-ece-autonomous-agri-rover-telemetry',
+    title: 'IEEE Robotics/ECE: Autonomous Agricultural Rover with Soil & Crop Health IoT',
+    category: 'Robotics & IoT',
+    badge: 'IEEE Robotics · ECE',
+    degreeSuitability: 'BE ECE / BE EEE / Mechanical / Robotics',
+    individualPrice: '₹2,999',
+    groupPrice: '₹5,999',
+    techStack: ['Raspberry Pi', 'Arduino', 'Ultrasonic / LiDAR', 'NPK & Soil Sensor', 'Python'],
+    shortSummary:
+      'Obstacle-avoiding field rover measuring soil moisture, NPK nutrients, and leaf health over IoT telemetry.',
+    abstract:
+      'Combines an autonomous wheeled chassis with ultrasonic obstacle avoidance, soil NPK/moisture probing, and camera-based leaf disease scoring, streaming field coordinates and irrigation advice to a farmer web app.',
+    problemStatement:
+      'Uniform manual watering and blind fertilizer application waste water and reduce crop yield across small farms.',
+    proposedSystem:
+      'Rover autonomously traverses crop rows, samples localized soil parameters, and generates zone-wise irrigation alerts.',
+    deliverables: [
+      'Arduino + Raspberry Pi source code & circuit diagram',
+      'IEEE base paper, architecture, full report & PPT',
+      'Official Internship Offer Letter & Completion Certificate',
+    ],
+    featured: false,
+  },
 ];

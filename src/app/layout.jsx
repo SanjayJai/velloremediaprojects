@@ -18,7 +18,9 @@ export const metadata = {
     'College projects in Vellore & Tamil Nadu with trending final year project ideas and internship project ideas across Robotics & IoT, AI & ML, Java, Web & Mobile Apps starting ₹2,999. Includes Offer Letter & Completion Certificate.',
   keywords: [
     'College Projects in Vellore',
-    'Internship Project in Vellore',
+    'IEEE Projects in Vellore',
+    'ECE Final Year IEEE Projects',
+    'EEE Final Year Projects Tamil Nadu',
     'Final Year Project Ideas',
     'Internship Project Ideas',
     'College Projects in Tamil Nadu',

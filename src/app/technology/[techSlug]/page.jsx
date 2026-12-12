@@ -2,6 +2,7 @@ import ProjectCatalogClient from '@/components/ProjectCatalogClient';
 import StudentEnquiryForm from '@/components/StudentEnquiryForm';
 import { DEFAULT_PROJECTS_CATALOG } from '@/data/projects-catalog';
 import { TECHNOLOGIES_LIST } from '@/data/taxonomies';
+import { buildBreadcrumbSchema, buildServiceSchema } from '@/lib/seo-schema';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
@@ -41,8 +42,21 @@ export default async function TechnologyProjectsPage({ params }) {
       p.category.toLowerCase().includes(tech.matchToken.toLowerCase()),
   );
 
+  const breadcrumbJsonLd = buildBreadcrumbSchema([
+    { name: 'Home', url: '/' },
+    { name: 'Projects', url: '/projects' },
+    { name: tech.name, url: `/technology/${tech.slug}` },
+  ]);
+  const serviceJsonLd = buildServiceSchema({
+    name: `${tech.name} Final Year & Internship Projects`,
+    description: `${tech.name} (${tech.group}) college projects with full source code, report, PPT, Offer Letter & Completion Certificate.`,
+    url: `/technology/${tech.slug}`,
+  });
+
   return (
     <main className="mx-auto max-w-7xl space-y-12 px-4 py-12 sm:px-6 lg:px-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
       <div className="text-xs text-slate-500">
         <Link href="/" className="hover:text-blue-700">Home</Link> /{' '}
         <Link href="/projects" className="hover:text-blue-700">Projects</Link> /{' '}

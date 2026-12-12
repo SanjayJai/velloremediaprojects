@@ -89,6 +89,55 @@ export default async function CityProjectsPage({ params }) {
       </section>
 
       <section className="space-y-4 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 className="text-xl font-bold text-slate-900">
+              Colleges &amp; Campus Corridors Around {hub.city} ({hub.district})
+            </h2>
+            <p className="mt-1 text-xs text-slate-500">
+              Independent project guidance for students studying across {hub.city} &amp; {hub.district} (not an
+              official institutional tie-up).
+            </p>
+          </div>
+          <Link
+            href="/ieee-projects"
+            className="rounded-full bg-blue-50 px-4 py-1.5 text-xs font-semibold text-blue-800 hover:bg-blue-100">
+            Explore IEEE Projects in {hub.city} →
+          </Link>
+        </div>
+
+        {Array.isArray(hub.nearbyColleges) && hub.nearbyColleges.length > 0 && (
+          <div className="flex flex-wrap gap-2">
+            {hub.nearbyColleges.map((college) => (
+              <span
+                key={college}
+                className="rounded-full border border-slate-200 bg-slate-50 px-3.5 py-1.5 text-xs font-medium text-slate-700">
+                {college}
+              </span>
+            ))}
+          </div>
+        )}
+
+        <div className="flex flex-wrap gap-2 border-t border-slate-100 pt-4 text-xs">
+          <Link href="/degree/computer-science-engineering" className="font-semibold text-blue-800 hover:underline">
+            CSE Projects in {hub.city}
+          </Link>
+          <span className="text-slate-300">•</span>
+          <Link href="/degree/electronics-and-communication" className="font-semibold text-blue-800 hover:underline">
+            ECE IEEE Projects in {hub.city}
+          </Link>
+          <span className="text-slate-300">•</span>
+          <Link href="/degree/electrical-and-electronics" className="font-semibold text-blue-800 hover:underline">
+            EEE Projects in {hub.city}
+          </Link>
+          <span className="text-slate-300">•</span>
+          <Link href="/degree/mca" className="font-semibold text-blue-800 hover:underline">
+            MCA / BCA / BSc Projects in {hub.city}
+          </Link>
+        </div>
+      </section>
+
+      <section className="space-y-4 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">
         <h2 className="text-xl font-bold text-slate-900">
           Explore {hub.city} Internship Projects by Domain
         </h2>

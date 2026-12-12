@@ -83,16 +83,32 @@ export default async function CityCategoryProjectsPage({ params }) {
       <section className="grid grid-cols-1 items-center gap-8 rounded-3xl border border-slate-200 bg-white p-6 shadow-xs sm:p-10 lg:grid-cols-12">
         <div className="space-y-4 lg:col-span-7">
           <span className="inline-block rounded-full bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-800">
-            {hub.city}, Tamil Nadu · {cat.name}
+            {hub.city} ({hub.district}) · {cat.name}
           </span>
           <h1 className="text-3xl font-bold text-slate-900 sm:text-4xl">
-            {cat.name} Internship Project in {hub.city}
+            {cat.name} &amp; IEEE Projects in {hub.city}
           </h1>
           <p className="text-sm leading-relaxed text-slate-600 sm:text-base">
-            {cat.overview} Built for students across {hub.popularCollegesFocus}—starting at{' '}
+            {cat.overview} Independent student support across {hub.popularCollegesFocus}—starting at{' '}
             <strong>₹2,999 (Individual)</strong> and <strong>₹5,999 (Group)</strong> with Official Internship Offer
             Letter on letterhead &amp; Completion Certificate.
           </p>
+          {Array.isArray(hub.nearbyColleges) && hub.nearbyColleges.length > 0 && (
+            <div className="flex flex-wrap gap-1.5 pt-1">
+              {hub.nearbyColleges.slice(0, 5).map((college) => (
+                <span
+                  key={college}
+                  className="rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] font-medium text-slate-700">
+                  {college}
+                </span>
+              ))}
+              <Link
+                href="/ieee-projects"
+                className="rounded-full bg-blue-50 px-2.5 py-1 text-[11px] font-semibold text-blue-800 hover:bg-blue-100">
+                IEEE Base Papers →
+              </Link>
+            </div>
+          )}
           <div className="flex flex-wrap gap-2">
             {cat.skillsCovered.map((s) => (
               <span key={s} className="rounded-lg bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700">

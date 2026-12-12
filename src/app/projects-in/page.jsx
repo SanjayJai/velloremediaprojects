@@ -130,17 +130,19 @@ export default function TamilNaduHubPage() {
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <span className="inline-flex items-center gap-1 text-xs font-semibold text-blue-800">
-                      <MapPin className="size-3.5" /> Tamil Nadu
+                      <MapPin className="size-3.5" /> {hub.district}
                     </span>
                     <h3 className="mt-1 text-lg font-bold text-slate-900">
                       <Link href={`/projects-in/${hub.slug}`} className="hover:text-blue-800 hover:underline">
-                        College Projects in {hub.city}
+                        College &amp; IEEE Projects in {hub.city}
                       </Link>
                     </h3>
                   </div>
                   <GraduationCap className="size-5 shrink-0 text-slate-400" />
                 </div>
-                <p className="mt-1.5 text-xs text-slate-500">Colleges &amp; Campuses: {hub.popularCollegesFocus}</p>
+                <p className="mt-1.5 text-xs text-slate-500">
+                  Campuses: {hub.nearbyColleges?.slice(0, 3).join(', ') || hub.popularCollegesFocus}
+                </p>
 
                 <div className="mt-4 flex flex-wrap gap-1.5">
                   {CATEGORY_META_LIST.slice(0, 6).map((cat) => (

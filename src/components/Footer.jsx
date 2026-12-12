@@ -84,6 +84,7 @@ const Footer = () => {
           <p>© {new Date().getFullYear()} Vellore Media Digital Solutions. All rights reserved.</p>
           <div className="flex flex-wrap items-center gap-4">
             <Link href="/projects-in" className="hover:text-blue-800">Tamil Nadu Hub</Link>
+            <Link href="/ieee-projects" className="hover:text-blue-800">IEEE Projects</Link>
             <Link href="/project-ideas" className="hover:text-blue-800">Project Ideas</Link>
             <Link href="/internships" className="hover:text-blue-800">Internships</Link>
             <Link href="/verify" className="hover:text-blue-800">Verify Certificate</Link>

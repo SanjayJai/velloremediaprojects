@@ -2,6 +2,7 @@ import ProjectCatalogClient from '@/components/ProjectCatalogClient';
 import StudentEnquiryForm from '@/components/StudentEnquiryForm';
 import { DEFAULT_PROJECTS_CATALOG } from '@/data/projects-catalog';
 import { DEPARTMENTS_LIST } from '@/data/taxonomies';
+import { buildBreadcrumbSchema, buildServiceSchema } from '@/lib/seo-schema';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 
@@ -36,9 +37,21 @@ export default async function DegreeProjectsPage({ params }) {
   }
 
   const projects = DEFAULT_PROJECTS_CATALOG.filter((p) => dept.recommendedCategories.includes(p.category));
+  const breadcrumbJsonLd = buildBreadcrumbSchema([
+    { name: 'Home', url: '/' },
+    { name: 'Projects', url: '/projects' },
+    { name: dept.name, url: `/degree/${dept.slug}` },
+  ]);
+  const serviceJsonLd = buildServiceSchema({
+    name: `${dept.name} (${dept.shortCode}) Final Year & IEEE Internship Projects`,
+    description: dept.overview,
+    url: `/degree/${dept.slug}`,
+  });
 
   return (
     <main className="mx-auto max-w-7xl space-y-12 px-4 py-12 sm:px-6 lg:px-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }} />
       <div className="text-xs text-slate-500">
         <Link href="/" className="hover:text-blue-700">Home</Link> /{' '}
         <Link href="/projects" className="hover:text-blue-700">Projects</Link> /{' '}

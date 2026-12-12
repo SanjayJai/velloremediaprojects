@@ -65,6 +65,12 @@ export default function sitemap() {
       priority: 0.95,
     },
     {
+      url: `${BASE}/ieee-projects`,
+      lastModified: now,
+      changeFrequency: 'daily',
+      priority: 0.95,
+    },
+    {
       url: `${BASE}/verify`,
       lastModified: now,
       changeFrequency: 'daily',

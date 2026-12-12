@@ -6,7 +6,7 @@ import { ArrowRight, FileText, GraduationCap, Search } from 'lucide-react';
 import Link from 'next/link';
 import { useState } from 'react';
 
-const ProjectCatalogClient = ({ initialProjects = [], initialCategory = 'All', initialQuery = '' }) => {
+const ProjectCatalogClient = ({ initialProjects = [], initialCategory = 'All', initialQuery = '', maxAllItems = 0 }) => {
   const [selectedCategory, setSelectedCategory] = useState(initialCategory);
   const [search, setSearch] = useState(initialQuery);
 
@@ -21,6 +21,9 @@ const ProjectCatalogClient = ({ initialProjects = [], initialCategory = 'All', i
       (project.degreeSuitability || '').toLowerCase().includes(q);
     return catOk && searchOk;
   });
+
+  const visibleProjects =
+    selectedCategory === 'All' && !search.trim() && maxAllItems > 0 ? filtered.slice(0, maxAllItems) : filtered;
 
   return (
     <div className="space-y-6">
@@ -74,7 +77,7 @@ const ProjectCatalogClient = ({ initialProjects = [], initialCategory = 'All', i
         </div>
       ) : (
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((project) => (
+          {visibleProjects.map((project) => (
             <article
               key={project.slug}
               className="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:border-blue-700 hover:shadow-md">

@@ -50,7 +50,6 @@ export default async function CityCategoryProjectsPage({ params }) {
     notFound();
   }
 
-  const projects = DEFAULT_PROJECTS_CATALOG.filter((p) => p.category === cat.name);
   const combinedFaqs = [...cat.faqs, ...hub.faqs];
   const breadcrumbJsonLd = buildBreadcrumbSchema([
     { name: 'Home', url: '/' },
@@ -134,7 +133,7 @@ export default async function CityCategoryProjectsPage({ params }) {
         <h2 className="text-2xl font-bold text-slate-900">
           Trending {cat.name} Topics for {hub.city} Students
         </h2>
-        <ProjectCatalogClient initialProjects={projects} initialCategory={cat.name} />
+        <ProjectCatalogClient initialProjects={DEFAULT_PROJECTS_CATALOG} initialCategory={cat.name} />
       </section>
 
       <section className="space-y-4 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">

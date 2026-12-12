@@ -73,7 +73,9 @@ const WORK_SHOWCASE_PREVIEWS = [
 ];
 
 export default function HomePage() {
-  const featured = DEFAULT_PROJECTS_CATALOG.filter((p) => p.featured).slice(0, 6);
+  const featured = DEFAULT_PROJECTS_CATALOG.filter((p) => p.featured);
+  const nonFeatured = DEFAULT_PROJECTS_CATALOG.filter((p) => !p.featured);
+  const catalogForHome = [...featured, ...nonFeatured];
 
   return (
     <main className="pb-20">
@@ -226,7 +228,7 @@ export default function HomePage() {
             </Link>
           </div>
         </div>
-        <ProjectCatalogClient initialProjects={featured} />
+        <ProjectCatalogClient initialProjects={catalogForHome} maxAllItems={9} />
       </Reveal>
 
       {/* Main-Site Style Dark Gradient Deliverables Banner (matching DownloadApp.tsx) */}

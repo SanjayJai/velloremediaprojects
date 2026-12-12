@@ -41,7 +41,6 @@ export default async function CategoryDetailPage({ params }) {
     notFound();
   }
 
-  const projects = DEFAULT_PROJECTS_CATALOG.filter((p) => p.category === cat.name);
   const breadcrumbJsonLd = buildBreadcrumbSchema([
     { name: 'Home', url: '/' },
     { name: 'Projects', url: '/projects' },
@@ -105,7 +104,7 @@ export default async function CategoryDetailPage({ params }) {
 
       <section className="space-y-6">
         <h2 className="text-2xl font-bold text-slate-900">{cat.name} Project Catalog</h2>
-        <ProjectCatalogClient initialProjects={projects} initialCategory={cat.name} />
+        <ProjectCatalogClient initialProjects={DEFAULT_PROJECTS_CATALOG} initialCategory={cat.name} />
       </section>
 
       <section className="space-y-4 rounded-3xl border border-slate-200 bg-white p-6 sm:p-8">

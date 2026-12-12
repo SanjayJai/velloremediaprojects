@@ -518,7 +518,7 @@ export const DEFAULT_PROJECTS_CATALOG = [
       'Dataset, abstract, report & PPT',
       'Official Internship Offer Letter & Completion Certificate',
     ],
-    featured: false,
+    featured: true,
   },
   {
     slug: 'data-science-tamil-nadu-crop-yield-forecasting',
@@ -564,7 +564,7 @@ export const DEFAULT_PROJECTS_CATALOG = [
       'Abstract, architecture diagram, report & PPT',
       'Official Internship Offer Letter & Completion Certificate',
     ],
-    featured: false,
+    featured: true,
   },
   {
     slug: 'blockchain-academic-certificate-tamper-proof-vault',
@@ -610,6 +610,29 @@ export const DEFAULT_PROJECTS_CATALOG = [
       'Architecture diagram, abstract, report & PPT',
       'Official Internship Offer Letter & Completion Certificate',
     ],
+    featured: true,
+  },
+  {
+    slug: 'cloud-aws-terraform-serverless-cicd-pipeline',
+    title: 'Serverless CI/CD Deployment Pipeline & Log Anomaly Alerting',
+    category: 'Cloud Computing & DevOps',
+    badge: 'AWS / Cloud DevOps',
+    degreeSuitability: 'BE CSE / IT / Cloud Computing / MCA',
+    individualPrice: '₹2,999',
+    groupPrice: '₹5,999',
+    techStack: ['AWS Lambda', 'Terraform', 'GitHub Actions', 'Docker', 'Next.js'],
+    shortSummary: 'Infrastructure-as-Code automated cloud deployment pipeline with real-time error alerting.',
+    abstract:
+      'Provisions stateless cloud functions, object storage, and CI/CD test gates using Terraform and GitHub Actions while streaming build and runtime anomalies to an admin dashboard.',
+    problemStatement:
+      'Manual cloud console configuration introduces configuration drift, downtime, and untracked server errors.',
+    proposedSystem:
+      'Declarative Terraform modules automate environment provisioning while webhook log monitors trigger instant failure alerts.',
+    deliverables: [
+      'Terraform IaC scripts + GitHub Actions YAML + Monitoring UI',
+      'Cloud architecture diagram, abstract, report & PPT',
+      'Official Internship Offer Letter & Completion Certificate',
+    ],
     featured: false,
   },
   {
@@ -633,7 +656,7 @@ export const DEFAULT_PROJECTS_CATALOG = [
       'ER diagram, abstract, full report & PPT',
       'Official Internship Offer Letter & Completion Certificate',
     ],
-    featured: false,
+    featured: true,
   },
   {
     slug: 'php-laravel-clinic-appointment-inventory-portal',
